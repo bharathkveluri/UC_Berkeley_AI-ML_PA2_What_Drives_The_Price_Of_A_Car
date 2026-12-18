@@ -112,4 +112,3 @@ The raw gaps are much larger than the model's effects because features overlap: 
 └── images/                              # charts saved by the notebook
 ```
 
-To reproduce, run all cells in `PA2_WhatDrivesThePriceOfACar.ipynb` (about 3–5 minutes). Requires pandas ≥ 1.4, numpy, matplotlib, seaborn and scikit-learn ≥ 1.3 (for `TargetEncoder`).
