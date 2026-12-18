@@ -1,7 +1,5 @@
 # What Drives the Price of a Used Car?
 
-**Notebook:** [PA2_WhatDrivesThePriceOfACar.ipynb](PA2_WhatDrivesThePriceOfACar.ipynb)
-
 ## Business problem
 Used-car dealerships make money by buying vehicles (at auction or as trade-ins) and reselling them at a margin. Profit depends on **buying vehicles that are in demand at the optimal price** and **selling them quickly at the highest price buyers will pay**. A car priced too high sits on the lot and ties up cash, and a car priced too low gives away margin.
 
